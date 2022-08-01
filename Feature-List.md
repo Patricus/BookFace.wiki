@@ -21,13 +21,11 @@
 - Logged in users can edit comments they have created.
 - Logged in users can delete comments they have created.
 
-## 5. Send friend requests, view pending friend requests, decline friend requests
+## 5. Send friend requests, view pending friend requests, decline friend requests, accept friend request, see friends, remove a friend (unfriend)
 - Logged in users can send friend requests to other users.
 - Logged in users can view friend requests other users have sent them.
 - Logged in users can accept friend requests.
 - Logged in users can decline friend requests.
-
-## 6. Accept friend request, see friends, remove a friend (unfriend)
 - Logged in users can accept a friend request.
 - Logged in users can see users they are friends with.
 - Logged in users can remove users they are friends with (unfriend).
