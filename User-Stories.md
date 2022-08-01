@@ -50,17 +50,16 @@
 ### Delete
 - As a logged in user, I can unfriend friend accounts.
 
-# Group
+# Comment
 
 ### Create
-- As a logged in user, I can create a group for accounts to join.
+- As a logged in user, I can create comments on posts my account and friend accounts have made.
 
 ### Read
-- As a logged in user, I can see groups my account is a part of.
-- As a logged in user, I can see group feeds that I'm a part of.
+- As a logged in user, I can see comments my account and friend accounts have made.
 
 ### Update
-- As a logged in user, I can update groups that I have owner permission for.
+- As a logged in user, I can update comments that my account made.
 
 ### Delete
-- As a logged in user, I can delete groups that I have owner permission for.
+- As a logged in user, I can delete comments that my account made.
