@@ -31,3 +31,19 @@
 - Logged in users can accept a friend request.
 - Logged in users can see users they are friends with.
 - Logged in users can remove users they are friends with (unfriend).
+
+## 7. Production README
+- Brief explanation of what the app is and does.
+- How to start development environment
+- Technologies used
+- Link to live site
+- Link to Wiki docs
+- Discussion of two features that show off the team's technical abilities
+- Discussion of both challenges faced and the way the team solved them
+- Code snippets to highlight the best code
+
+## 8. Bonus Features
+- Users can like/unlike posts
+- Users can search for other users
+- Users can create, join, invite and leave groups
+- Users can chat with friends
