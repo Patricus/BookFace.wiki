@@ -1,4 +1,4 @@
-# Account
+# User
 
 ### Create
 - As a logged in user, I can sign up for an account.
