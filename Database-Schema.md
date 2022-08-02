@@ -38,4 +38,4 @@
 | id              | False     |    int      |  PK(SERIAL)  |    N/A      |
 | account_id      | False     |    int      |FK(account.id)|    NO       |
 | friend_id       | False     |    int      |FK(account.id)|    NO       |
-
+| accepted        | False     |   boolean   |     N/A      |    FALSE    |
