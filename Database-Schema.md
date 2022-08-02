@@ -13,8 +13,6 @@
 | born_from       | True      | string(255) |     N/A      |    NO       |
 | profile_pic     | True      | string(255) |     N/A      |    NO       |
 | cover_pic       | True      | string(255) |     N/A      |    NO       |
-| created_at      | False     | string(255) |     N/A      |    NO       |
-| edited_at       | False     | string(255) |     N/A      |    NO       |
 
 | post            | Nullable? | DataType    |    Key?      | Default Val |
 | :-----:         | :-----:   | :-------:   |   :------:   |   :-----:   |
