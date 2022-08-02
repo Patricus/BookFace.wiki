@@ -8,8 +8,7 @@
 | email           | False     | string(255) |     N/A      |    NO       |
 | hashed password | False     | string(255) |     N/A      |    NO       |
 | birthday        | False     | string(255) |     N/A      |    NO       |
-| pronoun         | False     |    int      |     N/A      |    NO       |
-| gender          | True      | string(15)  |     N/A      |    NO       |
+| bio             | True      | string(101) |     N/A      |    NO       |
 | lives_in        | True      | string(255) |     N/A      |    NO       |
 | born_from       | True      | string(255) |     N/A      |    NO       |
 | profile_pic     | True      | string(255) |     N/A      |    NO       |
